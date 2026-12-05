@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-jSB4OvpW.js","./dist-hcMg1aGP.js"])))=>i.map(i=>d[i]);
+import{r as e}from"./dist-hcMg1aGP.js";import{o as t}from"./index-CysS_baR.js";var n=e(`Device`,{web:()=>t(()=>import(`./web-jSB4OvpW.js`).then(e=>new e.DeviceWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Device};
